@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khatira Jabbar portfolio</title>
+<meta name="claude:search" content="A personal portfolio for an AI video creator and junior full-stack developer. Visitors watch AI-made TV commercials, app and product ads, a music video, a fashion campaign film and social video ads, read what each one was made with, and find code projects and contact links. Minimal white layout with black type and one orange accent, like a product designer's site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101010);--soft:light-dark(#f1f1ef,#1b1b1b);--ink:light-dark(#111111,#f2f2f0);--mute:light-dark(#62625f,#a3a3a0);--line:light-dark(#dcdcd8,#2e2e2e);--hot:#ff5a1f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:500;line-height:1.05;margin:0}
+a{color:inherit}
+.band{padding-block:clamp(36px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+video{display:block;width:100%;height:auto;background:#000;border-radius:10px}
+.m{color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(5vw,16px);max-width:none}
+nav b{font:600 17px "Inter Tight",sans-serif}
+nav b i{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--hot);margin-right:8px;font-style:normal}
+nav div{display:flex;gap:clamp(14px,3vw,28px);flex-wrap:wrap}
+nav a{text-decoration:none;font-size:15px;padding:10px 0}
+nav a:hover{color:var(--hot)}
+@media(max-width:640px){nav .wrap{flex-direction:column;align-items:flex-start;gap:0;padding-bottom:0}nav div{flex-wrap:nowrap;overflow-x:auto;width:100%;scrollbar-width:none}nav div::-webkit-scrollbar{display:none}nav a{flex:none}}
+</style>
+<nav><div class="wrap"><b><i></i>khatira jabbar</b><div><a href="#tv">tv ads</a><a href="#film">music video</a><a href="#product">product ads</a><a href="#social">social</a><a href="#code">code</a><a href="#contact">contact</a></div></div></nav>
+
+<style>
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(36px,5.2vw,60px);letter-spacing:-.02em}
+.hero p{font-size:17px;max-width:44ch;margin:20px 0 0}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:28px;padding-top:20px;border-top:1px solid var(--line)}
+.facts div{font-size:14px;color:var(--mute)}
+.facts b{display:block;font:500 28px "Inter Tight",sans-serif;color:var(--ink)}
+.facts div:first-child b{color:var(--hot)}
+.reel{position:relative}
+.reel span{position:absolute;left:12px;top:12px;background:var(--hot);color:#fff;font-size:13px;padding:4px 10px;border-radius:99px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.reel{order:-1}}
+</style>
+<header class="band hero"><div class="wrap">
+  <div>
+    <h1>ai video ads that run on tv and in feeds</h1>
+    <p>i'm khatira, a creator and junior full-stack developer in baku. i write the script, generate the people and places, give them voices, and cut the ad, in english or azerbaijani.</p>
+    <div class="facts">
+      <div><b>200+</b>videos since aug 2026</div>
+      <div><b>90s</b>us tv commercials</div>
+      <div><b>2</b>languages, en + az</div>
+    </div>
+  </div>
+  <div class="reel">
+    <video src="media/ctv_podcast.mp4" poster="media/ctv_podcast.jpg" autoplay muted loop playsinline aria-label="AI podcast-style TV commercial, muted preview"></video>
+    <span>playing: podcast-style tv ad, muted</span>
+  </div>
+</div></header>
+
+<style>
+.sec{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:8px 24px;margin-bottom:28px}
+.sec h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.015em}
+.sec p{margin:0;max-width:52ch}
+.card h3{font-size:20px;margin:14px 0 4px}
+.card p{margin:0;font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tags s{text-decoration:none;font-size:13px;border:1px solid var(--line);border-radius:99px;padding:3px 10px;color:var(--mute)}
+.tv{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(16px,2.4vw,28px);align-items:start}
+.tv .card:first-child{grid-row:span 2}
+.tv .card:first-child h3{font-size:24px}
+@media(max-width:900px){.tv{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.tv .card:first-child{grid-column:span 2;grid-row:auto}}
+@media(max-width:560px){.tv{grid-template-columns:minmax(0,1fr)}.tv .card:first-child{grid-column:auto}}
+</style>
+<section class="band" id="tv" style="background:var(--soft)"><div class="wrap">
+  <div class="sec"><h2>tv commercials</h2><p class="m">90-second final-expense insurance ads for us connected tv (roku and similar). every person, voice and scene is ai-generated.</p></div>
+  <div class="tv" id="tvlist"></div>
+</div></section>
+
+<style>
+.mv{background:#0d1420;color:#eef1f6}
+.mv .wrap{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:clamp(20px,3vw,44px);align-items:end}
+.mv h2{font-size:clamp(30px,4vw,44px);margin-bottom:12px}
+.mv p{margin:0 0 12px;color:#b9c3d2}
+.mv .tags s{border-color:#2c3a50;color:#b9c3d2}
+@media(max-width:820px){.mv .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band mv" id="film"><div class="wrap">
+  <video src="media/lasthomework.mp4" poster="media/lasthomework.jpg" controls preload="none" playsinline style="aspect-ratio:16/9"></video>
+  <div>
+    <h2>genghis khan, fan music video</h2>
+    <p>a self-initiated fan video for miike snow's song. 93 seconds and two characters: a night walk through baku under the flame towers, a bar, an empty bed. every shot is ai, with the same faces held from start to finish and lyrics set on screen.</p>
+    <div class="tags"><s>music video</s><s>character consistency</s><s>4k</s></div>
+    <p style="margin-top:14px;font-size:14px">music: miike snow, "genghis khan"</p>
+  </div>
+</div></section>
+
+<style>
+.prod{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,2vw,24px);align-items:start}
+@media(max-width:820px){.prod{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.film{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(20px,3vw,40px);align-items:center;margin-top:clamp(36px,5vw,64px);padding-top:clamp(28px,4vw,48px);border-top:1px solid var(--line)}
+.film h3{font-size:clamp(26px,3vw,34px);margin-bottom:10px}
+.film a{color:var(--hot)}
+@media(max-width:820px){.film{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="product"><div class="wrap">
+  <div class="sec"><h2>product and app ads</h2><p class="m">short vertical ads, from script to final cut: an ai health app in english, a kids' supplement and a shower filter in azerbaijani.</p></div>
+  <div class="prod" id="prodlist"></div>
+  <div class="film">
+    <video src="media/blur_campaign.mp4" poster="media/blur_campaign.jpg" controls preload="none" playsinline style="aspect-ratio:16/9"></video>
+    <div><h3>blur eyewear campaign film</h3><p class="m">a two-minute fashion film for an eyewear collection: a cast of ai models wearing the eleven frames, one colour per look, kept consistent from shot to shot. made for my ai professional diploma, alongside the shop itself.</p><p><a href="https://blur-eyewear.vercel.app">see the shop →</a></p></div>
+  </div>
+</div></section>
+
+<style>
+.feed{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(12px,2vw,24px);align-items:start}
+.feed .card:last-child video{border-radius:10px}
+@media(max-width:1000px){.feed{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.feed{grid-template-columns:repeat(2,minmax(0,1fr))}.feed .card p{font-size:14px}}
+</style>
+<section class="band" id="social" style="background:var(--soft)"><div class="wrap">
+  <div class="sec"><h2>social ads in azerbaijani</h2><p class="m">vertical ads in azerbaijani for mira, a filtered shower head sold in azerbaijan. ugc-style, animated, claymation and product loops.</p></div>
+  <div class="feed" id="feedlist"></div>
+</div></section>
+
+<style>
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.flow div{background:var(--bg);padding:22px}
+.flow b{display:block;font:500 22px "Inter Tight",sans-serif;margin-bottom:6px}
+.flow div:first-child b{color:var(--hot)}
+.flow p{margin:0;font-size:15px}
+@media(max-width:760px){.flow{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:420px){.flow{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="wrap">
+  <div class="sec"><h2>how an ad gets made</h2><p class="m">one person, end to end, usually in a day or two.</p></div>
+  <div class="flow">
+    <div><b>script</b><p>hook, offer and call to action, written with claude and checked against platform and compliance rules.</p></div>
+    <div><b>visuals</b><p>start frames and clips in higgsfield (seedance, kling, veo, gpt image) and magnific, with characters kept consistent.</p></div>
+    <div><b>voice</b><p>voiceover and lip-sync with elevenlabs and heygen, in english or azerbaijani.</p></div>
+    <div><b>edit</b><p>cut, captions and versions in capcut and ffmpeg: one ad, many phone numbers and hooks.</p></div>
+  </div>
+</div></section>
+
+<style>
+.code{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,28px)}
+.code a{display:block;background:var(--bg);text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:22px;transition:border-color .2s}
+.code a:hover{border-color:var(--hot)}
+.code h3{font-size:22px;margin-bottom:8px}
+.code p{margin:0 0 14px;font-size:15px}
+.code u{text-decoration:none;color:var(--hot);font-size:15px}
+@media(max-width:820px){.code{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="code" style="background:var(--soft)"><div class="wrap">
+  <div class="sec"><h2>code</h2><p class="m">studying full-stack development at code academy (c#, asp.net core), with an ai professional diploma, high honour.</p></div>
+  <div class="code">
+    <a href="https://northward-chi.vercel.app"><h3>northward</h3><p>a story-driven browser game: phaser 3 client, .net 10 microservices behind an api gateway, postgresql, live and played by real users.</p><u>play it →</u></a>
+    <a href="https://blur-eyewear.vercel.app"><h3>blur eyewear</h3><p>an eyewear shop that shows the collection as ai campaign looks, with consistent characters across 11 frames. supabase sign-in, three languages.</p><u>visit the shop →</u></a>
+    <a href="https://github.com/khatirajabbar/EventHub.Api"><h3>eventhub</h3><p>event ticketing api and front office in asp.net core: jwt, google sign-in, unit-tested controllers and services, docker.</p><u>see the code →</u></a>
+  </div>
+</div></section>
+
+<style>
+.contact{background:var(--hot);color:#fff}
+.contact h2{font-size:clamp(34px,5vw,56px);max-width:18ch}
+.contact .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.contact a{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;border-radius:99px;background:#fff;color:#111;text-decoration:none;font-weight:500}
+.contact a:hover{background:#111;color:#fff}
+.contact p{margin:20px 0 0;opacity:.9}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+  <h2>open to remote work, anywhere</h2>
+  <div class="row">
+    <a href="mailto:khatirajabbar@gmail.com">khatirajabbar@gmail.com</a>
+    <a href="https://www.linkedin.com/in/khatirajabbar">linkedin</a>
+    <a href="https://github.com/khatirajabbar">github</a>
+  </div>
+  <p>baku, azerbaijan · gmt+4 · english, turkish, azerbaijani</p>
+</div></section>
+
+<script>
+{
+const tv=[
+ {v:"ctv_podcast",t:"podcast-style commercial",d:"a host at her desk, customer scenes and a voiceover, 87 seconds. delivered in several phone-number versions and revised for compliance.",g:["higgsfield seedance","elevenlabs","ffmpeg"]},
+ {v:"ctv_anchor",t:"news-anchor format",d:"an anchor at a city-skyline desk with testimonial scenes. delivered in several versions, each with its own number read out.",g:["higgsfield","lip-sync","captions"]},
+ {v:"ctv_family",t:"grandma and grandson",d:"a family podcast angle for the same offer, written as a back-and-forth between two characters.",g:["character consistency","dialogue"]}
+];
+const feed=[
+ {v:"mira_song",t:"animated song ad",d:"a music-video series with characters that stay the same across episodes.",r:"9/16"},
+ {v:"mira_women",t:"ugc spokesperson",d:"an ai creator talking to camera in azerbaijani, tested with several hooks.",r:"9/16"},
+ {v:"mira_mothers",t:"for mothers",d:"the same product aimed at parents, with its own script and hook.",r:"9/16"},
+ {v:"mira_clay",t:"claymation",d:"a stop-motion look made entirely with ai.",r:"9/16"},
+ {v:"mira_filter",t:"product loop",d:"a 10-second square loop on the filter's 90-day life.",r:"1/1"}
+];
+const prod=[
+ {v:"healz_v31",t:"healz ai, explainer",d:"an english app ad for an ai that helps cancer patients read their reports: a spokesperson, real app screens and bold captions.",r:"9/16"},
+ {v:"healz_v8",t:"healz ai, hospital story",d:"a second angle for the same app, opening on an operating room and walking through how it works.",r:"9/16"},
+ {v:"fishoil",t:"easyfishoil, animated",d:"a 3d-animated story in azerbaijani about a picky eater, with the product as the hero.",r:"9/16"},
+ {v:"mira_7",t:"mira, studio spokesperson",d:"a clean studio ugc ad in azerbaijani that keeps the same presenter and product in every shot.",r:"9/16"}
+];
+const vid=(x,r)=>`<video src="media/${x}.mp4" poster="media/${x}.jpg" controls preload="none" playsinline${r?` style="aspect-ratio:${r}"`:''}></video>`;
+document.getElementById('tvlist').innerHTML=tv.map(x=>`<div class="card">${vid(x.v,'16/9')}<h3>${x.t}</h3><p class="m">${x.d}</p><div class="tags">${x.g.map(s=>`<s>${s}</s>`).join('')}</div></div>`).join('');
+document.getElementById('prodlist').innerHTML=prod.map(x=>`<div class="card">${vid(x.v,x.r)}<h3>${x.t}</h3><p class="m">${x.d}</p></div>`).join('');
+document.getElementById('feedlist').innerHTML=feed.map(x=>`<div class="card">${vid(x.v,x.r)}<h3>${x.t}</h3><p class="m">${x.d}</p></div>`).join('');
+document.addEventListener('play',e=>{for(const v of document.querySelectorAll('video'))if(v!==e.target&&!v.muted)v.pause()},true);
+}
+</script>
+</body>
+</html>
